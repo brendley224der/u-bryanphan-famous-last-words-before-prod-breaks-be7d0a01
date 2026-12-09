@@ -7,7 +7,7 @@ before it breaks production -- to /output/entry.txt.
 Pure standard library, deterministic: the same line every run.
 """
 
-LINE = "I replaced the error handling with a comment that says 'this never happens'. Deploying now."
+LINE = "I ran the migration on prod instead of staging — the connection strings looked identical. Deploying now."
 
 
 def main() -> None:
